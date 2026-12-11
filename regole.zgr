@@ -1,13 +1,13 @@
 ZIA-GIULY-REGOLE-1
-MEYCIQDGJY8Sd2o+16lOMswvONl6u/BsAoSWPzcb5RRAmEYuHQIhAL67Q4w66zf9Cx6a4YcTNHfKGMffDdAyU8nfidhhV9Rc
-versione	1
+MEYCIQCGxN4xgkXlri1qnSkYbmaFwpIrCFD6HoU+BeRNJU5/JAIhAMIkJOCjRA6RJX1nihvEPxGNpWnWTnL3Rcb/Wy/e/oJ+
+versione	2
 == registro ==
 # Generato da tools/genera_registro.py dall'Official List. NON modificare a mano.
 # I <id> <nome> <marchi separati da ;> <pacchetto Android> <domini separati da ;>
 # N <id istituto> <id riga> <numero E.164> <finalita> <da dove si chiama> <direzione> <titolare>
 # direzione: E = la banca dichiara di ricevere soltanto su questo numero; U = usato anche in uscita; N = non classificato
 I	ISP	Intesa Sanpaolo S.p.A.	Intesa Sanpaolo;Inbiz	com.latuabancaperandroid	intesasanpaolo.com
-I	UC	UniCredit S.p.A.	UniCredit;buddy	com.unicredit	unicredit.it;unicredit.eu
+I	UC	UniCredit S.p.A.	UniCredit	com.unicredit	unicredit.it;unicredit.eu
 I	BPM	Banco BPM S.p.A.	Banco BPM;YouWeb;YouApp;Webank	com.lynxspa.bancopopolare	bancobpm.it
 I	BPER	BPER Banca S.p.A.	BPER	it.gruppobper.ams.android.bper	bper.it;gruppobper.it
 I	MPS	Banca Monte dei Paschi di Siena S.p.A.	Banca MPS	it.copergmps.rt.pf.android.sp.bmps	mps.it
@@ -16,6 +16,8 @@ I	BNL	Banca Nazionale del Lavoro S.p.A.	BNL BNP Paribas;Hello bank!	it.bnl.apps.
 I	PI	Poste Italiane S.p.A. (BancoPosta, Postepay)	Poste Italiane;BancoPosta;Postepay;PosteID	com.posteitaliane.spim	poste.it;posteitaliane.it
 I	FIN	FinecoBank S.p.A.	Fineco	com.fineco.it	finecobank.com
 I	MED	Banca Mediolanum S.p.A.	Mediolanum;SelfyConto	com.mediolanum.android.fullbanca	bancamediolanum.it;mediolanum.it
+I	FND	Findomestic Banca S.p.A.	Findomestic	com.beeweeb.findomestic	findomestic.it;findomestic.com
+I	BUD	buddy UniCredit (UniCredit S.p.A.)	buddy UniCredit;buddybank;buddy	eu.unicredit.internet.buddybank	buddybank.com;buddyunicredit.it
 N	ISP	N001	+39800303303	Assistenza clienti privati e banca online; blocco carte, GeoControl	Italia (numero verde, fisso e cellulare)	E	Banca
 N	ISP	N002	+390118019200	Assistenza clienti privati e banca online; blocco carte dall'estero	Estero (a pagamento)	N	Banca
 N	ISP	N003	+39800312316	Assistenza clienti portale Inbiz (imprese)	Italia (numero verde)	E	Banca
@@ -118,6 +120,15 @@ N	MED	N102	+390260843768	Centrale di allarme Blocco Carte dall'estero	Estero	N	T
 N	MED	N103	+39800151616	Servizio clienti Nexi: blocco carte di credito	Italia (numero verde)	N	Terzo (Nexi)
 N	MED	N104	+390234980020	Servizio clienti Nexi dall'estero	Estero	N	Terzo (Nexi)
 N	MED	N105	+18004736896	Servizio clienti Nexi dagli Stati Uniti	USA	N	Terzo (Nexi)
+N	FND	N106	+39800254762	Blocco carta di credito (furto, smarrimento, contraffazione)	Italia (numero verde, cellulare e fisso)	N	Banca
+N	FND	N107	+390553232242	Blocco carta di credito dall'estero	Estero	N	Banca
+N	FND	N108	+39803888	Servizio clienti; informazioni carta	Italia (da telefono fisso)	N	Banca
+N	FND	N109	+390552666111	Servizio clienti da cellulare	Italia (da cellulare)	N	Banca
+N	FND	N110	+390553374555	Informazioni carta da cellulare	Italia (da cellulare)	N	Banca
+N	FND	N111	+39848844999	Richiesta di un prestito	Italia	N	Banca
+N	FND	N112	+39848800615	Apertura Conto Deposito	Italia	N	Banca
+N	BUD	N113	+39800290915	Blocco carte buddy (furto o smarrimento)	Italia (numero verde)	N	Banca
+N	BUD	N114	+390286814900	Blocco carte buddy dall'estero	Estero	N	Banca
 == modello ==
 # Modello generato dal modulo addestramento. NON modificare a mano.
 #bias	-3.7784
